@@ -1,0 +1,3 @@
+- **Input**: [1,2,3,4,5], n=3  
+- **Expected Output**: [3,4,5]  
+- **Actual Output**: [3,4,5] ✅
